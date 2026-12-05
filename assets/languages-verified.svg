@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="450" viewBox="0 0 420 450" role="img" aria-labelledby="title desc">
+  <title id="title">Languages</title>
+  <desc id="desc">Measured source-file byte shares: HTML 76.28%, CSS 9.53%, JavaScript 9.40%, Python 3.12%, and Rust 1.66%.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#131e38"/>
+      <stop offset=".55" stop-color="#1c2a4b"/>
+      <stop offset="1" stop-color="#322958"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8db6ef"/>
+      <stop offset="1" stop-color="#bd87db"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="418" height="448" rx="27"/></clipPath>
+    <clipPath id="track"><rect x="25" y="111" width="370" height="11" rx="5.5"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="418" height="448" rx="27" fill="url(#surface)" stroke="url(#edge)" stroke-width="2"/>
+  <g clip-path="url(#frame)">
+    <circle cx="417" cy="-11" r="146" fill="#b682e5" fill-opacity=".1"/>
+    <path d="M260 0 420 162M307 0 420 115" stroke="#c4b2ff" stroke-opacity=".08" stroke-width="2"/>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="25" y="62" fill="#f4f7ff" font-size="31" font-weight="800">Languages</text>
+    <text x="26" y="87" fill="#bac9e5" font-size="13">Share of verified source-file bytes</text>
+    <rect x="25" y="111" width="370" height="11" rx="5.5" fill="#0a1327"/>
+    <g clip-path="url(#track)">
+      <rect x="25" y="111" width="282.248" height="11" fill="#f49368"/>
+      <rect x="307.248" y="111" width="35.271" height="11" fill="#76a9f1"/>
+      <rect x="342.519" y="111" width="34.789" height="11" fill="#eedc6d"/>
+      <rect x="377.308" y="111" width="11.559" height="11" fill="#87c9a2"/>
+      <rect x="388.867" y="111" width="6.133" height="11" fill="#d8a87e"/>
+    </g>
+    <g fill="#0a1429" fill-opacity=".58" stroke="#8199c7" stroke-opacity=".34">
+      <rect x="24" y="139" width="372" height="50" rx="13"/>
+      <rect x="24" y="194" width="372" height="50" rx="13"/>
+      <rect x="24" y="249" width="372" height="50" rx="13"/>
+      <rect x="24" y="304" width="372" height="50" rx="13"/>
+      <rect x="24" y="359" width="372" height="50" rx="13"/>
+    </g>
+    <g>
+      <circle cx="46" cy="164" r="13" fill="#f49368"/>
+      <circle cx="46" cy="219" r="13" fill="#76a9f1"/>
+      <circle cx="46" cy="274" r="13" fill="#eedc6d"/>
+      <circle cx="46" cy="329" r="13" fill="#87c9a2"/>
+      <circle cx="46" cy="384" r="13" fill="#d8a87e"/>
+    </g>
+    <g fill="#101a2f" font-size="10" font-weight="800" text-anchor="middle">
+      <text x="46" y="168">H</text><text x="46" y="223">C</text>
+      <text x="46" y="278">JS</text><text x="46" y="333">Py</text>
+      <text x="46" y="388">Rs</text>
+    </g>
+    <g fill="#f4f7ff" font-size="16" font-weight="700">
+      <text x="67" y="167">HTML</text><text x="67" y="222">CSS</text>
+      <text x="67" y="277">JavaScript</text><text x="67" y="332">Python</text>
+      <text x="67" y="387">Rust</text>
+    </g>
+    <g fill="#f4f7ff" font-size="16" font-weight="800" text-anchor="end">
+      <text x="376" y="167">76.28%</text><text x="376" y="222">9.53%</text>
+      <text x="376" y="277">9.40%</text><text x="376" y="332">3.12%</text>
+      <text x="376" y="387">1.66%</text>
+    </g>
+    <g fill="#263754">
+      <rect x="67" y="176" width="296" height="5" rx="2.5"/>
+      <rect x="67" y="231" width="296" height="5" rx="2.5"/>
+      <rect x="67" y="286" width="296" height="5" rx="2.5"/>
+      <rect x="67" y="341" width="296" height="5" rx="2.5"/>
+      <rect x="67" y="396" width="296" height="5" rx="2.5"/>
+    </g>
+    <g>
+      <rect x="67" y="176" width="225.799" height="5" rx="2.5" fill="#f49368"/>
+      <rect x="67" y="231" width="28.217" height="5" rx="2.5" fill="#76a9f1"/>
+      <rect x="67" y="286" width="27.832" height="5" rx="2.5" fill="#eedc6d"/>
+      <rect x="67" y="341" width="9.248" height="5" rx="2.5" fill="#87c9a2"/>
+      <rect x="67" y="396" width="4.905" height="5" rx="2.5" fill="#d8a87e"/>
+    </g>
+    <text x="26" y="431" fill="#a7b9dc" font-size="11">68 FILES • 970,662 BYTES • 05 DEC 2026</text>
+  </g>
+</svg>
