@@ -22,8 +22,8 @@
 ## Sta*tus*
 
 <p align="center">
-  <img src="./assets/status.svg" width="36%" alt="Status: five measured languages, 68 source files, and 28 commits in checked repositories." />
-  <img src="./assets/languages-verified.svg" width="36%" alt="Languages: HTML 76.28%, CSS 9.53%, JavaScript 9.40%, Python 3.12%, and Rust 1.66%." />
+  <img src="./assets/status.svg" width="30%" alt="Status: five measured languages, 68 source files, and 28 commits in checked repositories." />
+  <img src="./assets/languages-verified.svg" width="30%" alt="Languages: HTML 76.28%, CSS 9.53%, JavaScript 9.40%, Python 3.12%, and Rust 1.66%." />
 </p>
 
 *Percentages are based on source-file bytes in local projects checked on December 5, 2026. They represent code volume, not time spent. Experimental .px files are excluded. Swift is listed in Tools, but no local 2026 source file was available to include in the calculation.*
