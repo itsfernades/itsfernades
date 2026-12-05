@@ -23,7 +23,7 @@
 
 ![Status de desenvolvimento em 2026: 24 commits auditados, seis linguagens verificadas e 70 arquivos de código](./assets/status-2026.svg)
 
-![Languages: HTML 76.28%; CSS 9.53%; JavaScript 9.40%; Python 3.12%; Rust 1.66%; Polx less than 0.01%. Swift is listed in Tools without a measured share.](./assets/languages-2026.svg)
+![Languages: HTML 76.28%; CSS 9.53%; JavaScript 9.40%; Python 3.12%; Rust 1.66%; Polx less than 0.01%. Swift is listed in Tools without a measured share.](./assets/languages.svg)
 
 *Percentages are based on source-file bytes in local projects checked on December 5, 2026. They represent code volume, not time spent. Swift is listed in Tools, but no local 2026 source file was available to include in the calculation.*
 
