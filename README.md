@@ -21,8 +21,11 @@
 
 ## Sta*tus*
 
-![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=itsfernades&theme=github_dark)
-![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=itsfernades&theme=github_dark)
+![Status de desenvolvimento em 2026: 24 commits auditados, seis linguagens verificadas e 70 arquivos de código](./assets/status-2026.svg)
+
+![Linguagens de 2026: HTML 76,28%; CSS 9,53%; JavaScript 9,40%; Python 3,12%; Rust 1,66%; Polx menos de 0,01%. Swift aparece no perfil sem percentual medido.](./assets/languages-2026.svg)
+
+*Percentuais por bytes de arquivos-fonte nos projetos locais verificados em 5 de dezembro de 2026. Representam volume de código, não tempo de uso. Swift está nas ferramentas do perfil, mas não havia arquivo-fonte local de 2026 para entrar no cálculo.*
 
 ---
 
